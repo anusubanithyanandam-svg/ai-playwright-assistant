@@ -1,0 +1,9 @@
+Error: locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Submit' })
+  - locator resolved to <button disabled class="btn-primary">Submit</button>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is not enabled
+
+    at tests/login.spec.js:14:52
