@@ -1,0 +1,5 @@
+Feature: User Login Page
+1. User should be able to log in with a valid email and password.
+2. If the password is wrong, display the error message: "Invalid email or password".
+3. If the email or password field is empty, the Submit button should remain disabled.
+4. Clicking "Forgot Password" should redirect the user to the password reset page.
